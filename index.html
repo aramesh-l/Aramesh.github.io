@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>پیام</title>
+  <style>
+    @font-face {
+      font-family: 'VazirLocal';
+      src: local('Vazir'), local('Vazirmatn'), local('Tahoma');
+    }
+    body {
+      font-family: VazirLocal, system-ui, Tahoma, sans-serif;
+      direction: rtl;
+      background: #f5f6f8;
+      color: #111;
+      margin: 0;
+      padding: 20px;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 48px auto;
+      background: #fff;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 20px;
+    }
+    .meta {
+      color: #666;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    .message {
+      font-size: 18px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      background: linear-gradient(180deg, rgba(255,240,245,0.6), rgba(255,255,255,0.6));
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .footer {
+      margin-top: 18px;
+      font-size: 13px;
+      color: #888;
+      text-align: left;
+      direction: ltr;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>پیام برای خواننده</h1>
+    <div class="meta">این صفحه از طریق QR‌کد یا لینک قابل دسترسی است</div>
+    <div class="message">این پسر واسه دختر خودشه🎀</div>
+    <div class="footer">Generated: <span id="ts"></span></div>
+  </div>
+
+  <script>
+    // تاریخ و زمان محلی
+    const el = document.getElementById('ts');
+    const d = new Date();
+    el.textContent = d.toLocaleString('fa-IR');
+  </script>
+</body>
+</html>
